@@ -1,1 +1,1 @@
-Welcome to the NosAfter wiki!
+![](https://cdn.discordapp.com/attachments/378601190520520714/379303685257166850/unknown.png)
